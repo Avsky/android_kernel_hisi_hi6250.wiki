@@ -31,8 +31,8 @@ Create a directory where compiled kernel will be placed:
 Switch to the kernel directory and build it!
 
     cd android_kernel_huawei_hi6250
-    make ARCH=arm64 O=../out mrproper
+    make ARCH=arm64 O=../out mrproper #execute it only on the first build
     make ARCH=arm64 O=../out merge_hi6250_defconfig
     make ARCH=arm64 O=../out -j4
 
-Your kernel should now be in *out/arch/arm64/boot/Image*, but it into a boot image and boot your phone!
+Your kernel should now be in *out/arch/arm64/boot/Image.gz*, put it into a boot image and boot your phone!
